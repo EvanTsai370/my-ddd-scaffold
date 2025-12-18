@@ -1,0 +1,732 @@
+2025-12-17 09:37:07.879 [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 59433 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 09:37:07.880 [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 09:37:08.355 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 09:37:08.358 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 09:37:08.358 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 09:37:08.377 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 09:37:08.378 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 479 ms
+2025-12-17 09:37:08.671 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@65e61854
+2025-12-17 09:37:08.715 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 09:37:08.720 [main] INFO  org.example.Application - Started Application in 1.087 seconds (process running for 1.341)
+2025-12-17 09:37:13.722 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 09:37:13.723 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 09:37:13.723 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-12-17 09:37:13.788 [http-nio-8080-exec-2] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 09:37:13.817 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 09:37:13.901 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b83316d
+2025-12-17 09:37:13.902 [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 09:37:13.906 [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( username, pwd, email, city, street ) VALUES ( ?, ?, ?, ?, ? )
+2025-12-17 09:37:13.920 [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String)
+2025-12-17 09:37:13.923 [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 10:09:33.575 [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 59707 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 10:09:33.576 [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 10:09:34.147 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 10:09:34.152 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 10:09:34.152 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 10:09:34.177 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 10:09:34.177 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 582 ms
+2025-12-17 10:09:34.357 [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - Common ThreadPool initialized successfully! (♥◠‿◠)ﾉ
+2025-12-17 10:09:34.499 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@65e61854
+2025-12-17 10:09:34.552 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 10:09:34.556 [main] INFO  org.example.Application - Started Application in 1.236 seconds (process running for 1.499)
+2025-12-17 10:10:45.032 [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 59713 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 10:10:45.033 [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 10:10:45.524 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 10:10:45.528 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 10:10:45.528 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 10:10:45.547 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 10:10:45.547 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 495 ms
+2025-12-17 10:10:45.717 [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - Common ThreadPool initialized successfully! (♥◠‿◠)ﾉ
+2025-12-17 10:10:45.855 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@65e61854
+2025-12-17 10:10:45.902 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 10:10:45.907 [main] INFO  org.example.Application - Started Application in 1.125 seconds (process running for 1.376)
+2025-12-17 10:10:51.407 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 10:10:51.407 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 10:10:51.408 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 10:10:51.478 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 10:10:51.562 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c1634bf
+2025-12-17 10:10:51.563 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 10:10:51.566 [http-nio-8080-exec-1] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 10:10:51.598 [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street ) VALUES ( ?, ?, ?, ?, ?, ? )
+2025-12-17 10:10:51.613 [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001112827314814977(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String)
+2025-12-17 10:10:51.618 [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 10:10:51.628 [custom-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: custom-async-1
+2025-12-17 10:10:53.633 [custom-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001112827314814977
+2025-12-17 10:10:53.634 [custom-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 17:22:26.625 [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 63086 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 17:22:26.625 [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 17:22:27.139 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 17:22:27.143 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 17:22:27.143 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 17:22:27.163 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 17:22:27.163 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 519 ms
+2025-12-17 17:22:27.348 [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 17:22:27.490 [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@674c583e
+2025-12-17 17:22:27.539 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 17:22:27.544 [main] INFO  org.example.Application - Started Application in 1.187 seconds (process running for 1.474)
+2025-12-17 17:22:32.180 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 17:22:32.180 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 17:22:32.181 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-12-17 17:22:32.256 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 17:22:32.348 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@54c98ddd
+2025-12-17 17:22:32.349 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 17:22:32.353 [http-nio-8080-exec-1] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 17:22:32.388 [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street ) VALUES ( ?, ?, ?, ?, ?, ? )
+2025-12-17 17:22:32.403 [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001221463085121537(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String)
+2025-12-17 17:22:32.407 [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 17:22:32.429 [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 17:22:34.435 [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001221463085121537
+2025-12-17 17:22:34.435 [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 18:22:20.305 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 63627 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 18:22:20.305 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 18:22:20.689 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 18:22:20.695 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 18:22:20.704 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 18:26:31.747 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 63678 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 18:26:31.748 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 18:26:32.136 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 18:26:32.142 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 18:26:32.151 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 18:51:51.007 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 63871 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 18:51:51.007 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 18:51:51.370 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 18:51:51.376 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 18:51:51.385 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 18:52:46.908 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 63895 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 18:52:46.909 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 18:52:47.274 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 18:52:47.279 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 18:52:47.289 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 18:53:12.032 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 63899 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 18:53:12.033 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 18:53:12.375 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 18:53:12.380 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 18:53:12.387 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:05:23.026 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64470 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:05:23.027 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:05:23.471 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:05:23.476 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:05:23.487 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:06:55.172 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64481 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:06:55.173 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:06:55.588 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:06:55.594 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:06:55.604 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:07:41.863 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64520 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:07:41.864 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:07:42.257 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:07:42.263 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:07:42.273 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:09:35.458 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64592 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:09:35.459 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:09:35.808 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:09:35.813 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:09:35.821 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:12:48.342 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64702 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:12:48.343 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:12:48.700 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:12:48.705 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:12:48.714 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:13:03.449 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64709 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:13:03.450 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:13:03.879 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:13:03.885 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:13:03.894 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:17:58.190 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64850 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:17:58.191 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:17:58.573 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:17:58.579 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:17:58.590 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:20:53.062 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 64868 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:20:53.063 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:20:53.417 [] [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+2025-12-17 19:20:53.422 [] [main] INFO  o.s.b.a.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-12-17 19:20:53.431 [] [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+java.lang.IllegalArgumentException: Invalid value type for attribute 'factoryBeanObjectType': java.lang.String
+	at org.springframework.beans.factory.support.FactoryBeanRegistrySupport.getTypeForFactoryBeanFromAttributes(FactoryBeanRegistrySupport.java:86)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.getTypeForFactoryBean(AbstractAutowireCapableBeanFactory.java:838)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.isTypeMatch(AbstractBeanFactory.java:620)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doGetBeanNamesForType(DefaultListableBeanFactory.java:573)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.getBeanNamesForType(DefaultListableBeanFactory.java:532)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:138)
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:775)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:597)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:455)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:323)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1331)
+	at org.example.Application.main(Application.java:21)
+2025-12-17 19:23:14.386 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 65096 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:23:14.387 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:23:14.986 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 19:23:14.997 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 19:23:14.997 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 19:23:15.019 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 19:23:15.020 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 607 ms
+2025-12-17 19:23:15.198 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 19:23:15.419 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@4a8a60bc
+2025-12-17 19:23:15.494 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 19:23:15.500 [] [main] INFO  org.example.Application - Started Application in 1.404 seconds (process running for 1.677)
+2025-12-17 19:24:30.098 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 65111 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:24:30.099 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:24:30.643 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 19:24:30.648 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 19:24:30.648 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 19:24:30.670 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 19:24:30.670 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 555 ms
+2025-12-17 19:24:30.859 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 19:24:31.056 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@4a8a60bc
+2025-12-17 19:24:31.135 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 19:24:31.141 [] [main] INFO  org.example.Application - Started Application in 1.287 seconds (process running for 1.559)
+2025-12-17 19:29:25.685 [] [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 19:29:25.685 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 19:29:25.686 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-12-17 19:29:25.771 [26f47429f9064a2286cef6970359b898] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 19:29:25.859 [26f47429f9064a2286cef6970359b898] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1a2706df
+2025-12-17 19:29:25.860 [26f47429f9064a2286cef6970359b898] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 19:29:25.863 [26f47429f9064a2286cef6970359b898] [http-nio-8080-exec-2] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 19:29:25.894 [26f47429f9064a2286cef6970359b898] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 19:29:25.910 [26f47429f9064a2286cef6970359b898] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001253396464766977(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T19:29:25.889171(LocalDateTime), 2025-12-17T19:29:25.890003(LocalDateTime)
+2025-12-17 19:29:26.015 [] [http-nio-8080-exec-2] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.jdbc.BadSqlGrammarException: 
+### Error updating database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'create_time' in 'field list'
+### The error may exist in org/example/infrastructure/persistence/mapper/UserMapper.java (best guess)
+### The error may involve org.example.infrastructure.persistence.mapper.UserMapper.insert-Inline
+### The error occurred while setting parameters
+### SQL: INSERT INTO t_user  ( id, username, pwd, email, city, street, create_time, update_time )  VALUES (  ?, ?, ?, ?, ?, ?, ?, ?  )
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'create_time' in 'field list'
+; bad SQL grammar []] with root cause
+java.sql.SQLSyntaxErrorException: Unknown column 'create_time' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:121)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:354)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.ibatis.logging.jdbc.PreparedStatementLogger.invoke(PreparedStatementLogger.java:58)
+	at jdk.proxy3/jdk.proxy3.$Proxy100.execute(Unknown Source)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:48)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:75)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:425)
+	at jdk.proxy2/jdk.proxy2.$Proxy79.insert(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:272)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperMethod.execute(MybatisMapperMethod.java:59)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy$PlainMethodInvoker.invoke(MybatisMapperProxy.java:156)
+	at com.baomidou.mybatisplus.core.override.MybatisMapperProxy.invoke(MybatisMapperProxy.java:93)
+	at jdk.proxy2/jdk.proxy2.$Proxy82.insert(Unknown Source)
+	at org.example.infrastructure.persistence.repository.UserRepositoryImpl.save(UserRepositoryImpl.java:24)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717)
+	at org.example.infrastructure.persistence.repository.UserRepositoryImpl$$SpringCGLIB$$0.save(<generated>)
+	at org.example.application.service.UserApplicationService.registerUser(UserApplicationService.java:48)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717)
+	at org.example.application.service.UserApplicationService$$SpringCGLIB$$0.registerUser(<generated>)
+	at org.example.interfaces.web.UserController.register(UserController.java:29)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-12-17 19:32:56.066 [e56b5a44b56a452685dcfd2236c9ef42] [http-nio-8080-exec-4] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 19:32:56.066 [e56b5a44b56a452685dcfd2236c9ef42] [http-nio-8080-exec-4] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 19:32:56.067 [e56b5a44b56a452685dcfd2236c9ef42] [http-nio-8080-exec-4] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001254278111662082(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T19:32:56.066730(LocalDateTime), 2025-12-17T19:32:56.066754(LocalDateTime)
+2025-12-17 19:32:56.068 [e56b5a44b56a452685dcfd2236c9ef42] [http-nio-8080-exec-4] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 19:32:56.071 [] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 19:32:58.072 [] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001254278111662082
+2025-12-17 19:32:58.072 [] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 19:36:04.457 [fff01c78458b42c990ac8b23dfbe05e3] [http-nio-8080-exec-9] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 88 ms
+2025-12-17 19:39:08.625 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 65358 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:39:08.626 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:39:09.169 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 19:39:09.179 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 19:39:09.179 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 19:39:09.201 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 19:39:09.202 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 557 ms
+2025-12-17 19:39:09.384 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 19:39:09.586 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@403132fc
+2025-12-17 19:39:09.665 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 19:39:09.670 [] [main] INFO  org.example.Application - Started Application in 1.296 seconds (process running for 1.57)
+2025-12-17 19:39:14.361 [] [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 19:39:14.361 [] [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 19:39:14.362 [] [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 19:39:14.433 [68889939dff54d649e738d89fb2895eb] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 19:39:14.519 [68889939dff54d649e738d89fb2895eb] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@12b52b93
+2025-12-17 19:39:14.520 [68889939dff54d649e738d89fb2895eb] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 19:39:14.523 [68889939dff54d649e738d89fb2895eb] [http-nio-8080-exec-1] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 19:39:14.557 [68889939dff54d649e738d89fb2895eb] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 19:39:14.572 [68889939dff54d649e738d89fb2895eb] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001255865479585794(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T19:39:14.552141(LocalDateTime), 2025-12-17T19:39:14.552795(LocalDateTime)
+2025-12-17 19:39:14.576 [68889939dff54d649e738d89fb2895eb] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 19:39:14.580 [] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 19:39:16.580 [] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001255865479585794
+2025-12-17 19:39:16.580 [] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 19:41:32.635 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 65375 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:41:32.636 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:41:33.158 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 19:41:33.161 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 19:41:33.162 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 19:41:33.188 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 19:41:33.188 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 535 ms
+2025-12-17 19:41:33.366 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 19:41:33.567 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@9d157ff
+2025-12-17 19:41:33.644 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 19:41:33.649 [] [main] INFO  org.example.Application - Started Application in 1.255 seconds (process running for 1.517)
+2025-12-17 19:41:41.838 [] [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 19:41:41.838 [] [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 19:41:41.839 [] [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 19:41:41.917 [dc30a723f33c4b23a024e0ac8ead1d5b] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 19:41:42.003 [dc30a723f33c4b23a024e0ac8ead1d5b] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e5312d0
+2025-12-17 19:41:42.004 [dc30a723f33c4b23a024e0ac8ead1d5b] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 19:41:42.008 [dc30a723f33c4b23a024e0ac8ead1d5b] [http-nio-8080-exec-1] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 19:41:42.043 [dc30a723f33c4b23a024e0ac8ead1d5b] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 19:41:42.059 [dc30a723f33c4b23a024e0ac8ead1d5b] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001256484080685058(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T19:41:42.038263(LocalDateTime), 2025-12-17T19:41:42.038990(LocalDateTime)
+2025-12-17 19:41:42.063 [dc30a723f33c4b23a024e0ac8ead1d5b] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 19:41:42.068 [dc30a723f33c4b23a024e0ac8ead1d5b] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 19:41:44.073 [dc30a723f33c4b23a024e0ac8ead1d5b] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001256484080685058
+2025-12-17 19:41:44.073 [dc30a723f33c4b23a024e0ac8ead1d5b] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 19:44:10.671 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 65386 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 19:44:10.671 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 19:44:11.223 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 19:44:11.227 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 19:44:11.227 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 19:44:11.249 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 19:44:11.250 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 561 ms
+2025-12-17 19:44:11.434 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 19:44:11.645 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@3a1d593e
+2025-12-17 19:44:11.723 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 19:44:11.729 [] [main] INFO  org.example.Application - Started Application in 1.305 seconds (process running for 1.574)
+2025-12-17 19:44:18.663 [] [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 19:44:18.663 [] [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 19:44:18.664 [] [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 19:44:18.733 [9536dfc97c6141f49f917e8c42f83685] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 19:44:18.816 [9536dfc97c6141f49f917e8c42f83685] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@25b95348
+2025-12-17 19:44:18.817 [9536dfc97c6141f49f917e8c42f83685] [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 19:44:18.820 [9536dfc97c6141f49f917e8c42f83685] [http-nio-8080-exec-1] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 19:44:18.853 [9536dfc97c6141f49f917e8c42f83685] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 19:44:18.871 [9536dfc97c6141f49f917e8c42f83685] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001257141797883906(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T19:44:18.848432(LocalDateTime), 2025-12-17T19:44:18.849366(LocalDateTime)
+2025-12-17 19:44:18.874 [9536dfc97c6141f49f917e8c42f83685] [http-nio-8080-exec-1] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 19:44:18.878 [9536dfc97c6141f49f917e8c42f83685] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 19:44:20.884 [9536dfc97c6141f49f917e8c42f83685] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001257141797883906
+2025-12-17 19:44:20.884 [9536dfc97c6141f49f917e8c42f83685] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 20:36:33.968 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 65820 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 20:36:33.969 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 20:36:34.524 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 20:36:34.535 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 20:36:34.535 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 20:36:34.560 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 20:36:34.560 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 573 ms
+2025-12-17 20:36:34.741 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 20:36:34.940 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@664a9613
+2025-12-17 20:36:35.023 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 20:36:35.028 [] [main] INFO  org.example.Application - Started Application in 1.311 seconds (process running for 1.582)
+2025-12-17 20:38:10.214 [] [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 20:38:10.214 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 20:38:10.215 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 20:38:10.299 [5b03f4c0f104417d929da140cf214f94] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 20:38:10.389 [5b03f4c0f104417d929da140cf214f94] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6687c414
+2025-12-17 20:38:10.390 [5b03f4c0f104417d929da140cf214f94] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 20:38:10.394 [5b03f4c0f104417d929da140cf214f94] [http-nio-8080-exec-2] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 20:38:10.426 [5b03f4c0f104417d929da140cf214f94] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 20:38:10.443 [5b03f4c0f104417d929da140cf214f94] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001270695997464577(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T20:38:10.421335(LocalDateTime), 2025-12-17T20:38:10.422619(LocalDateTime)
+2025-12-17 20:38:10.453 [5b03f4c0f104417d929da140cf214f94] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 20:38:10.458 [5b03f4c0f104417d929da140cf214f94] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 20:38:12.463 [5b03f4c0f104417d929da140cf214f94] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001270695997464577
+2025-12-17 20:38:12.463 [5b03f4c0f104417d929da140cf214f94] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 20:38:28.510 [6dc07bc53ce143bdaadfc59bd13a0929] [http-nio-8080-exec-3] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 20:38:28.511 [6dc07bc53ce143bdaadfc59bd13a0929] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 20:38:28.512 [6dc07bc53ce143bdaadfc59bd13a0929] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001270771981475842(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T20:38:28.511504(LocalDateTime), 2025-12-17T20:38:28.511540(LocalDateTime)
+2025-12-17 20:38:28.513 [6dc07bc53ce143bdaadfc59bd13a0929] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 20:38:28.514 [6dc07bc53ce143bdaadfc59bd13a0929] [my-async-2] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-2
+2025-12-17 20:38:30.142 [ff2cd8992f244403bf0f124324afb670] [http-nio-8080-exec-4] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 20:38:30.143 [ff2cd8992f244403bf0f124324afb670] [http-nio-8080-exec-4] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 20:38:30.143 [ff2cd8992f244403bf0f124324afb670] [http-nio-8080-exec-4] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001270778826579969(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T20:38:30.143083(LocalDateTime), 2025-12-17T20:38:30.143115(LocalDateTime)
+2025-12-17 20:38:30.144 [ff2cd8992f244403bf0f124324afb670] [http-nio-8080-exec-4] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 20:38:30.145 [ff2cd8992f244403bf0f124324afb670] [my-async-3] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-3
+2025-12-17 20:38:30.517 [6dc07bc53ce143bdaadfc59bd13a0929] [my-async-2] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001270771981475842
+2025-12-17 20:38:30.517 [6dc07bc53ce143bdaadfc59bd13a0929] [my-async-2] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 20:38:31.878 [1dd80dc75a3a4f6fbad86bea58be4d83] [http-nio-8080-exec-5] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 20:38:31.879 [1dd80dc75a3a4f6fbad86bea58be4d83] [http-nio-8080-exec-5] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 20:38:31.879 [1dd80dc75a3a4f6fbad86bea58be4d83] [http-nio-8080-exec-5] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001270786107891713(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T20:38:31.879087(LocalDateTime), 2025-12-17T20:38:31.879112(LocalDateTime)
+2025-12-17 20:38:31.880 [1dd80dc75a3a4f6fbad86bea58be4d83] [http-nio-8080-exec-5] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 20:38:31.881 [1dd80dc75a3a4f6fbad86bea58be4d83] [my-async-4] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-4
+2025-12-17 20:38:32.150 [ff2cd8992f244403bf0f124324afb670] [my-async-3] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001270778826579969
+2025-12-17 20:38:32.150 [ff2cd8992f244403bf0f124324afb670] [my-async-3] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 20:38:33.886 [1dd80dc75a3a4f6fbad86bea58be4d83] [my-async-4] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001270786107891713
+2025-12-17 20:38:33.887 [1dd80dc75a3a4f6fbad86bea58be4d83] [my-async-4] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 21:15:42.753 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 66160 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 21:15:42.754 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 21:15:43.317 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 21:15:43.328 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 21:15:43.328 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 21:15:43.352 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 21:15:43.353 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 581 ms
+2025-12-17 21:15:43.531 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 21:15:43.731 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@664a9613
+2025-12-17 21:15:43.809 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 21:15:43.815 [] [main] INFO  org.example.Application - Started Application in 1.322 seconds (process running for 1.61)
+2025-12-17 21:15:46.792 [] [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 21:15:46.792 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 21:15:46.793 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 21:15:46.866 [7850093375424557b7c071efb200f3a9] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 21:15:46.958 [7850093375424557b7c071efb200f3a9] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@398f7f8c
+2025-12-17 21:15:46.959 [7850093375424557b7c071efb200f3a9] [http-nio-8080-exec-2] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 21:15:46.962 [7850093375424557b7c071efb200f3a9] [http-nio-8080-exec-2] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 21:15:46.994 [7850093375424557b7c071efb200f3a9] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 21:15:47.011 [7850093375424557b7c071efb200f3a9] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001280160733798402(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T21:15:46.989900(LocalDateTime), 2025-12-17T21:15:46.990589(LocalDateTime)
+2025-12-17 21:15:47.016 [7850093375424557b7c071efb200f3a9] [http-nio-8080-exec-2] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 21:15:47.023 [7850093375424557b7c071efb200f3a9] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 21:15:49.028 [7850093375424557b7c071efb200f3a9] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001280160733798402
+2025-12-17 21:15:49.029 [7850093375424557b7c071efb200f3a9] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 21:15:52.875 [5b0c225d847d4a3c8ddaea0c4255a6ba] [http-nio-8080-exec-3] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: batman1
+2025-12-17 21:15:52.876 [5b0c225d847d4a3c8ddaea0c4255a6ba] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 21:15:52.876 [5b0c225d847d4a3c8ddaea0c4255a6ba] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001280185530523649(Long), batman1(String), password123(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T21:15:52.876174(LocalDateTime), 2025-12-17T21:15:52.876208(LocalDateTime)
+2025-12-17 21:15:52.878 [5b0c225d847d4a3c8ddaea0c4255a6ba] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 21:15:52.879 [5b0c225d847d4a3c8ddaea0c4255a6ba] [my-async-2] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-2
+2025-12-17 21:15:54.884 [5b0c225d847d4a3c8ddaea0c4255a6ba] [my-async-2] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001280185530523649
+2025-12-17 21:15:54.884 [5b0c225d847d4a3c8ddaea0c4255a6ba] [my-async-2] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 21:16:08.850 [ce7c6f37421a4082b052bb9b7e142155] [http-nio-8080-exec-4] WARN  o.e.i.web.exception.GlobalExceptionHandler - 参数校验失败: 请求参数非法
+2025-12-17 21:16:40.604 [f93a24c0b85b4cf7849dce8e90b891e0] [http-nio-8080-exec-5] WARN  o.e.i.web.exception.GlobalExceptionHandler - 参数校验失败: 请求参数非法
+2025-12-17 21:17:01.306 [3439995cb4c843c99877e2e12bdea1b2] [http-nio-8080-exec-6] WARN  o.e.i.web.exception.GlobalExceptionHandler - 参数校验失败: Invalid Parameters
+2025-12-17 21:17:05.429 [6ebd4675ddf24130b75fea60a835c678] [http-nio-8080-exec-7] WARN  o.e.i.web.exception.GlobalExceptionHandler - 参数校验失败: 请求参数非法
+2025-12-17 21:19:05.710 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 66189 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 21:19:05.711 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 21:19:06.378 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 21:19:06.383 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 21:19:06.383 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 21:19:06.405 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 21:19:06.405 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 673 ms
+2025-12-17 21:19:06.603 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 21:19:06.820 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@437ebf59
+2025-12-17 21:19:06.905 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 21:19:06.911 [] [main] INFO  org.example.Application - Started Application in 1.487 seconds (process running for 2.106)
+2025-12-17 21:19:11.069 [] [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 21:19:11.069 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 21:19:11.070 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 21:21:08.472 [66eaefa5f55843889509efe1d9af41e3] [http-nio-8080-exec-2] WARN  o.e.i.web.exception.GlobalExceptionHandler - 参数校验失败: 请求参数非法
+2025-12-17 21:38:39.662 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 66335 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 21:38:39.663 [] [main] INFO  org.example.Application - No active profile set, falling back to 1 default profile: "default"
+2025-12-17 21:38:40.217 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 21:38:40.221 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 21:38:40.221 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 21:38:40.251 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 21:38:40.252 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 571 ms
+2025-12-17 21:38:40.431 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 21:38:40.636 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@664a9613
+2025-12-17 21:38:40.716 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 21:38:40.721 [] [main] INFO  org.example.Application - Started Application in 1.324 seconds (process running for 1.595)
+2025-12-17 21:38:49.126 [] [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-17 21:38:49.126 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-12-17 21:38:49.127 [] [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-12-17 21:38:49.220 [d5388267c06f4a958421165c13603d61] [http-nio-8080-exec-2] WARN  o.e.i.web.exception.GlobalExceptionHandler - 参数校验失败: 请求参数非法：密码长度不能少于6位
+2025-12-17 21:39:00.578 [f4a73fcd46c64533ae48ea34f538a8e8] [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-12-17 21:39:00.668 [f4a73fcd46c64533ae48ea34f538a8e8] [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@25bfef54
+2025-12-17 21:39:00.669 [f4a73fcd46c64533ae48ea34f538a8e8] [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-12-17 21:39:00.681 [f4a73fcd46c64533ae48ea34f538a8e8] [http-nio-8080-exec-3] INFO  o.e.application.service.UserApplicationService - 开始注册用户, username: aaaaaa
+2025-12-17 21:39:00.718 [f4a73fcd46c64533ae48ea34f538a8e8] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==>  Preparing: INSERT INTO t_user ( id, username, pwd, email, city, street, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ? )
+2025-12-17 21:39:00.735 [f4a73fcd46c64533ae48ea34f538a8e8] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - ==> Parameters: 2001286006415015937(Long), aaaaaa(String), pa加密码mm(String), batman@gotham.com(String), Gotham(String), Wayne Manor(String), 2025-12-17T21:39:00.712714(LocalDateTime), 2025-12-17T21:39:00.713707(LocalDateTime)
+2025-12-17 21:39:00.747 [f4a73fcd46c64533ae48ea34f538a8e8] [http-nio-8080-exec-3] DEBUG o.e.i.persistence.mapper.UserMapper.insert - <==    Updates: 1
+2025-12-17 21:39:00.753 [f4a73fcd46c64533ae48ea34f538a8e8] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - ==> 开始异步发送邮件, 当前线程: my-async-1
+2025-12-17 21:39:02.758 [f4a73fcd46c64533ae48ea34f538a8e8] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - 邮件发送内容: 欢迎用户 2001286006415015937
+2025-12-17 21:39:02.758 [f4a73fcd46c64533ae48ea34f538a8e8] [my-async-1] INFO  o.example.application.listener.UserCreatedListener - <== 邮件发送完成
+2025-12-17 21:56:29.179 [3b2702776f3648d2bafd1fdfa5794deb] [http-nio-8080-exec-6] WARN  o.e.i.web.exception.GlobalExceptionHandler - 参数校验失败: 请求参数非法：用户名不能为空, 用户名长度需在4-20字符之间
+2025-12-17 22:02:49.247 [] [main] INFO  org.example.Application - Starting Application using Java 21.0.7 with PID 66569 (/Users/bin/project/java/my-project/my-project-start/target/classes started by bin in /Users/bin/project/java/my-project)
+2025-12-17 22:02:49.248 [] [main] DEBUG org.example.Application - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-12-17 22:02:49.248 [] [main] INFO  org.example.Application - The following 1 profile is active: "dev"
+2025-12-17 22:02:49.823 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-12-17 22:02:49.828 [] [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-12-17 22:02:49.828 [] [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-12-17 22:02:49.853 [] [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-12-17 22:02:49.853 [] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 587 ms
+2025-12-17 22:02:50.033 [] [main] INFO  o.example.infrastructure.config.ThreadPoolConfig - 通用线程池初始化完毕: core=8, max=20, prefix=my-async-
+2025-12-17 22:02:50.232 [] [main] INFO  c.b.m.e.spring.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@18e7143f
+2025-12-17 22:02:50.310 [] [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-12-17 22:02:50.315 [] [main] INFO  org.example.Application - Started Application in 1.33 seconds (process running for 1.627)
